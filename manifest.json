@@ -1,0 +1,20 @@
+{
+  "name": "Adventist Health System SL",
+  "short_name": "AHS",
+  "description": "Waterloo Hospital – Computer Training Program results and certificates",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone"],
+  "orientation": "any",
+  "id": "./",
+  "lang": "en",
+  "categories": ["education"],
+  "background_color": "#06193a",
+  "theme_color": "#087a52",
+  "icons": [
+    { "src": "assets/images/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/images/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/images/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

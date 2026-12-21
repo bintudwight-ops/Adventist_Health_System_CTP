@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Adventist Health System (AHS) | Computer Training Program</title>
+<meta name="description" content="Adventist Health System (AHS), Waterloo – Computer Training Program. Check your results and certificate online.">
+<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#087a52">
+<link rel="icon" href="assets/images/icon-192.png"><link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+<meta name="color-scheme" content="light"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="AHS"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="format-detection" content="telephone=no">
+<style>/* painted before anything else loads, so the splash screen is the first thing seen */
+html,body{margin:0;background:#f7f8f6}#splash{position:fixed;inset:0;background:#f7f8f6;z-index:1000;display:flex;align-items:center;justify-content:center;text-align:center;color:#163d76;font-family:system-ui,sans-serif}.hidden{display:none!important}.view.hidden{display:none}#splash img{max-width:70vw}</style>
+<link rel="preload" as="image" href="assets/images/school-logo.png">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/modern.css">
+</head><body>
+
+<div id="splash">
+  <div id="splashSlides" aria-hidden="true"></div><div class="splash-shade"></div>
+  <div class="splash-content" role="status" aria-label="Loading Adventist Health System">
+    <div class="splash-device">
+      <div class="splash-screen">
+        <img class="splash-logo" src="assets/images/ahs-globe-logo.png" alt="Adventist Health System logo">
+        <p class="splash-kicker">WELCOME TO</p>
+        <h1 class="splash-institution">Adventist Health System (AHS)</h1>
+        <p class="splash-program">Computer Training Program</p>
+        <strong class="splash-location">WATERLOO</strong>
+        <div class="splash-progress" aria-hidden="true"><i></i></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- LANDING -->
+<div id="v-landing" class="view hidden">
+  <div id="slides" aria-hidden="true"></div><div class="shade"></div>
+  <span id="yr" hidden></span>
+  <header class="landing-header">
+    <div class="landing-brand">
+      <img src="assets/images/ahs-globe-logo.png" alt="">
+      <span>Adventist Health System <b>(AHS)</b></span>
+    </div>
+    <nav class="landing-nav" aria-label="Account">
+      <button type="button" class="landing-nav-login" id="lpStaff" aria-label="Staff Login"><span class="staff-nav-label">Staff Login</span><span class="staff-nav-label-short">Staff</span></button>
+      <button type="button" class="landing-nav-student" id="lpStudentPortal" aria-label="Open student portal" title="Student Portal"><span class="student-nav-icon" aria-hidden="true">🎓</span><span class="student-nav-label">Student Portal</span></button>
+      <button type="button" class="landing-install installBtn hidden" aria-label="Install app" title="Install app"><span aria-hidden="true">📲</span><span class="install-label">Install</span></button>
+      <button type="button" class="landing-nav-signup" id="lpLogin">Sign Up</button>
+    </nav>
+  </header>
+  <main class="landing-main">
+    <section class="landing-copy">
+      <span class="landing-eyebrow"><i></i> ADVENTIST HEALTH SYSTEM (AHS)</span>
+      <h1>COMPUTER<br><em>TRAINING</em><br>PROGRAM</h1>
+      <span class="landing-location"><i></i> WATERLOO</span>
+      <p>Build practical digital skills for a brighter future.</p>
+    </section>
+    <div class="landing-art" aria-hidden="true">
+      <div class="landing-orbit"></div>
+      <div class="landing-dots"></div>
+      <div class="landing-circuit landing-circuit-one"></div>
+      <div class="landing-circuit landing-circuit-two"></div>
+      <div class="landing-bars"><i></i><i></i><i></i></div>
+      <div class="landing-laptop">
+        <div class="laptop-lid">
+          <div class="laptop-window">
+            <div class="laptop-toolbar"><i></i><i></i><i></i><span></span></div>
+            <div class="laptop-content">
+              <img src="assets/images/ahs-globe-logo.png" alt="">
+              <b>Digital Skills</b>
+              <span>Computer Training Program</span>
+              <div class="laptop-apps"><i>W</i><i>X</i><i>P</i><i>O</i></div>
+            </div>
+          </div>
+        </div>
+        <div class="laptop-base"><i></i></div>
+      </div>
+      <div class="landing-glow"></div>
+    </div>
+  </main>
+</div>
+
+<!-- LOGIN -->
+<div id="v-login" class="view hidden">
+  <div class="login-box">
+    <div class="auth-layout auth-single">
+      <aside class="auth-institution">
+        <div class="auth-brand-mark"><img src="assets/images/ahs-globe-logo.png" alt="Adventist Health System logo"></div>
+        <p class="auth-org">ADVENTIST HEALTH SYSTEM (AHS)</p>
+        <h2 id="authWelcomeTitle">Welcome Back!</h2>
+        <p class="auth-welcome-copy" id="authWelcomeText">Sign in to continue to the Computer Training Program.</p>
+        <strong class="auth-campus">COMPUTER TRAINING PROGRAM <span>WATERLOO</span></strong>
+      </aside>
+      <div class="auth-pages">
+        <button type="button" class="auth-back" id="authBack" aria-label="Back to landing">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m7 7-7-7 7-7"></path></svg>
+        </button>
+        <button type="button" class="auth-close" id="authClose" aria-label="Close">×</button>
+        <header class="auth-mobile-brand"><img src="assets/images/ahs-globe-logo.png" alt="Adventist Health System logo"><b>ADVENTIST HEALTH SYSTEM (AHS)</b></header>
+        <form id="regForm" class="card auth-form auth-page" autocomplete="off">
+          <div class="auth-wave" aria-hidden="true"></div>
+          <div class="auth-mobile-emblem" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"></path></svg></div>
+          <h2 id="rTitle">Create an account</h2><p class="auth-sub" id="rSub">Set up your account</p>
+          <label>Full Name</label><input id="rName" required>
+          <label>Username</label><input id="rUser" required>
+          <label>Password</label><div class="password-field"><span class="field-icon">🔒</span><input id="rPass" type="password" required minlength="6"><button type="button" class="password-toggle" data-toggle-password="rPass" aria-label="Show password">👁</button></div>
+          <div id="rRoleBox"><label>Role</label><select id="rRole"><option>Admin</option><option>Tutor</option></select></div>
+          <p id="rMsg" class="err"></p>
+          <button class="btn auth-submit" id="rBtn">Sign Up</button>
+          <p class="center auth-switch">Already have an account? <a href="#" id="launchLogin">Log In</a></p>
+        </form>
+        <form id="loginForm" class="card auth-form auth-page hidden" autocomplete="off">
+          <div class="auth-wave" aria-hidden="true"></div>
+          <div class="auth-mobile-emblem" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"></path></svg></div>
+          <h2 id="lTitle">Log In</h2><p class="auth-sub" id="lSub">Sign in to continue</p>
+          <div id="lRoleBox"><label>Role</label><select id="lRole"><option>Main Admin</option><option>Admin</option><option>Tutor</option><option>Student</option></select></div>
+          <div id="lStaff"><label>Username</label><div class="icon-field"><span class="field-icon">👤</span><input id="lUser"></div><label>Password</label><div class="password-field"><span class="field-icon">🔒</span><input id="lPass" type="password"><button type="button" class="password-toggle" data-toggle-password="lPass" aria-label="Show password">👁</button></div></div>
+          <div id="lStud" class="hidden">
+            <label>Student ID Number</label><input id="sId" placeholder="e.g. CS100" inputmode="numeric" autocomplete="off">
+            <label>Year</label><select id="sYear"><option value="">Loading years…</option></select>
+            <label>Program</label><select id="sProg"><option>All Programs</option></select>
+          </div>
+          <p id="lErr" class="err"></p>
+          <button class="btn auth-submit" id="lBtn">Log In</button>
+          <p id="regLink" class="center auth-switch hidden">Don't have an account? <a href="#" id="goReg">Sign up</a></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- REGISTER -->
+<div id="v-register" class="view hidden"></div>
+
+<!-- STUDENT RESULT -->
+<div id="v-student" class="view hidden">
+  <div class="student-bg"><div id="studentSlides" class="auth-slides" aria-hidden="true"></div><div class="auth-shade"></div></div>
+  <header class="plainbar student-bar"><img class="logo sm" src="assets/images/school-logo.png" alt="" onerror="this.style.display='none'"><div class="student-brand"><b>Student Portal</b><small>ADVENTIST HEALTH SYSTEM SL · WATERLOO HOSPITAL</small></div><button class="btn ghost sm" id="stBack">← Back</button></header>
+  <div class="wrap" id="stBody"></div>
+</div>
+
+<!-- APP -->
+<div id="v-app" class="view hidden">
+  <div id="appSlides" class="app-slides" aria-hidden="true"></div><div class="app-shade"></div>
+  <header class="topbar"><button id="menuBtn" aria-label="Menu">☰</button><img class="logo sm" src="assets/images/school-logo.png" alt="" onerror="this.style.display='none'"><b>Adventist Health System SL</b><button class="top-profile" id="topProfileBtn" type="button" aria-label="Open profile"><img id="topAvatar" class="avatar" src="assets/images/school-logo.png" alt=""><span id="topUserName"></span></button></header>
+  <div id="overlay"></div>
+  <aside id="sidebar">
+    <div class="sb-head"><img class="logo md" src="assets/images/school-logo.png" alt="" onerror="this.style.display='none'"><h3>ADVENTIST HEALTH SYSTEM SL<br><span>WATERLOO HOSPITAL</span></h3></div>
+    <nav>
+      <a data-p="home" class="active">🏠 Home</a>
+      <a data-p="results">📝 Enter Results</a>
+      <a data-p="reports" id="navReports" class="hidden">📊 Reports</a>
+      <a data-p="admin" id="navAdmin" class="hidden">🛡️ Admin Control Panel</a>
+      <a class="installBtn hidden">📲 Install App</a>
+    </nav>
+    <div class="sb-bottom">
+      <div class="sb-profile"><button id="profileBtn" type="button" aria-label="Open profile"><img id="uAvatar" class="avatar" src="assets/images/school-logo.png" alt=""><span><b id="uName"></b><small id="uRole"></small></span></button></div>
+      <a id="logout">🚪 Logout</a>
+    </div>
+  </aside>
+  <main>
+    <div class="pagehead"><div><h1>ADVENTIST HEALTH SYSTEM SL</h1><span>Waterloo Hospital · Computer Training Program</span></div><button class="top-profile" id="pageProfileBtn" type="button" aria-label="Open profile"><span><b id="pageUserName"></b><small id="pageUserRole"></small></span><img id="pageAvatar" class="avatar" src="assets/images/school-logo.png" alt=""></button></div>
+    <section id="p-home">
+      <div class="hero"><img class="hlogo" src="assets/images/school-logo.png" alt="" onerror="this.style.display='none'"><div><span class="chip" id="today"></span><h2 id="welcome"></h2><p class="hero-description">This system manages student records and Microsoft Office training results. It grades automatically, calculates final averages by year and issues professional, printable certificates once a student has completed the program.</p></div></div>
+      <div class="stats" id="stats"></div>
+      <div class="home-dashboard">
+        <div class="home-main">
+          <section class="home-tile home-programs">
+            <div class="home-tile-head"><h3>Training Programs</h3><span>7 programs</span></div>
+            <div class="progs"><div><i>🪟</i>Microsoft Windows</div><div><i>📄</i>Microsoft Word</div><div><i>📊</i>Microsoft Excel</div><div><i>🗄️</i>Microsoft Access</div><div><i>📽️</i>Microsoft PowerPoint</div><div><i>📰</i>Microsoft Publisher</div><div><i>🌐</i>Internet</div></div>
+          </section>
+          <div class="home-info-grid">
+            <section class="home-tile">
+              <div class="home-tile-head"><h3>Grading Scale</h3></div>
+              <div class="gs"><span class="b Distinction">75 – 100</span> Distinction</div><div class="gs"><span class="b Credit">65 – 74</span> Credit</div><div class="gs"><span class="b Pass">50 – 64</span> Pass</div><div class="gs"><span class="b Fail">0 – 49</span> Fail</div>
+              <p class="muted home-note">Final Grade = total of all 7 programs ÷ 7. It appears only when all seven scores are entered. A certificate is issued only when all seven are entered and the final grade is a Pass or better.</p>
+            </section>
+            <section class="home-tile">
+              <div class="home-tile-head"><h3>How it works</h3></div>
+              <ol class="steps"><li>Choose the year and enter each student's grade per program.</li><li>The system interprets each score automatically.</li><li>When all 7 are in, the final grade is calculated.</li><li>The student opens the certificate online with their ID and year. Staff can print it as an image, PDF or on paper.</li></ol>
+            </section>
+          </div>
+        </div>
+        <aside class="home-side">
+          <section class="home-tile home-actions">
+            <div class="home-tile-head"><h3>Quick Actions</h3></div>
+            <div class="qa"><button class="btn" data-go="results">📝 Enter / View Results</button><button class="btn gold hidden" id="qaAdmin" data-go="admin">🛡️ Admin Control Panel</button></div>
+          </section>
+          <section class="home-tile">
+            <div class="home-tile-head"><h3>Why this system?</h3></div>
+            <ul class="ticks"><li>Automatic grade interpretation and final average</li><li>Results kept separately for each year</li><li>Certificates unlock only after the program is completed</li><li>Secure, role-based access to confidential results</li><li>Students view results with their Student ID and year</li><li>Professional A4 certificates with the signatories chosen by the Main Admin</li></ul>
+          </section>
+        </aside>
+      </div>
+    </section>
+    <section id="p-results" class="hidden">
+      <div class="results-kpis" id="resultsKpis" aria-live="polite"></div>
+      <div class="results-dashboard">
+        <aside class="results-sidebar">
+          <section class="results-card results-year-card">
+            <h2>Academic year</h2>
+            <strong id="resultsYearLabel">—</strong>
+            <p>Student progress and grade summaries for the selected year.</p>
+            <div class="results-year-detail"><span>Programs per student</span><b>7</b></div>
+            <div class="results-year-detail"><span>Passing score</span><b>50+</b></div>
+          </section>
+          <section class="results-card">
+            <h2>Grading scale</h2>
+            <div class="results-grade"><b class="b Distinction">75–100</b><span>Distinction</span></div>
+            <div class="results-grade"><b class="b Credit">65–74</b><span>Credit</span></div>
+            <div class="results-grade"><b class="b Pass">50–64</b><span>Pass</span></div>
+            <div class="results-grade"><b class="b Fail">0–49</b><span>Fail</span></div>
+          </section>
+        </aside>
+        <div class="results-content">
+          <div class="results-content-head"><div><h2>Student results</h2><p>Search, review, and manage student grades.</p></div></div>
+          <div class="toolbar">
+            <input id="search" placeholder="🔍 Search by Student ID or Name">
+            <select id="yearFilter" title="Year"></select>
+            <button class="btn ghost action-btn" id="exportCsv" title="Export to Excel (CSV)"><span class="action-icon">📤</span><span class="action-text">Export CSV</span></button>
+            <button class="btn action-btn" id="addBtn" title="Add Grade"><span class="action-icon">➕</span><span class="action-text">Add Grade</span></button>
+            <button class="btn action-btn" id="performanceImg" title="Performance as Image"><span class="action-icon">🖼️</span><span class="action-text">Performance as Image</span></button>
+            <button class="btn gold action-btn" id="performancePdf" title="Performance as PDF"><span class="action-icon">📄</span><span class="action-text">Performance as PDF</span></button>
+            <button class="btn action-btn" id="bulkStatements" title="All Statements PDF"><span class="action-icon">📄</span><span class="action-text">All Statements PDF</span></button>
+            <button class="btn gold action-btn" id="bulkCertificates" title="All Certificates PDF"><span class="action-icon">🎓</span><span class="action-text">All Certificates PDF</span></button>
+          </div>
+          <div class="tablewrap"><table class="tbl" id="stuTbl"><thead></thead><tbody></tbody></table></div>
+        </div>
+      </div>
+      <div id="performanceReport" class="performance-report" aria-hidden="true"></div>
+    </section>
+    <section id="p-reports" class="hidden">
+      <div class="report-toolbar"><select id="reportYear" title="Report Year"></select><button class="btn" id="printReport">🖨️ Print Report</button><button class="btn gold" id="reportPdf">📄 Save PDF</button></div>
+      <div id="reportBody" class="report-body"></div>
+    </section>
+    <section id="p-profile" class="hidden"></section>
+    <section id="p-admin" class="hidden">
+      <div class="admin-head"><div class="admin-icon">🛡️</div><div><h2>Admin Control Panel</h2><p>Manage grading access, certificate designs, academic years and user accounts.</p></div></div>
+      <div class="stats" id="adminStats"></div>
+      <div class="tabs" id="adminTabs" role="tablist">
+        <button type="button" class="tab active" data-tab="grading" role="tab" aria-label="Grading" title="Grading"><span class="tab-icon" aria-hidden="true">📝</span><span class="tab-label">Grading</span></button>
+        <button type="button" class="tab" data-tab="certs" role="tab" aria-label="Certificates" title="Certificates"><span class="tab-icon" aria-hidden="true">🎓</span><span class="tab-label">Certificates</span></button>
+        <button type="button" class="tab" data-tab="awards" role="tab" aria-label="Best Performance Awards" title="Best Performance Awards"><span class="tab-icon" aria-hidden="true">🏆</span><span class="tab-label">Best Performance Awards</span></button>
+        <button type="button" class="tab" data-tab="users" role="tab" aria-label="Users" title="Users"><span class="tab-icon" aria-hidden="true">👥</span><span class="tab-label">Users</span></button>
+        <button type="button" class="tab" data-tab="bin" role="tab" aria-label="Recycle Bin" title="Recycle Bin"><span class="tab-icon" aria-hidden="true">🗑️</span><span class="tab-label">Recycle Bin</span></button>
+      </div>
+      <div class="tabpane" id="tab-grading">
+        <div class="admin-control-grid">
+          <div class="panel">
+            <div class="panel-head"><div><h3>Grade Entry Portal</h3><p>Control whether assigned staff can add, edit or delete grades.</p></div><span class="status-pill" id="portalStatus">Checking…</span></div>
+            <div class="panel-body portal-row">
+              <p class="muted portal-note">When the portal is <b>closed</b>, only the Main Admin can enter or change grades. When it is <b>open</b>, staff who have the “Enter Grades” responsibility can work.</p>
+              <button class="btn" id="gradingToggle">Loading…</button>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="panel-head"><div><h3>Tutor Grade Approval</h3><p>Decide whether Tutor submissions need review.</p></div></div>
+            <div class="panel-body approval-settings"><label class="switch"><input type="checkbox" id="tutorApproval"><span>Require approval</span></label><p class="muted">When enabled, Tutor grades wait for approval before appearing in student results.</p></div>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><div><h3>Pending Tutor Grades</h3><p>Review submitted scores before they are added to student results.</p></div></div>
+          <div class="panel-head hidden" id="pendingBar"><b id="pendingCount"></b><div class="btnrow"><button type="button" class="btn ok sm" id="approveAll">Approve all</button></div></div>
+          <div class="tablewrap"><table class="tbl"><thead><tr><th>Submitted</th><th>Tutor</th><th>Student</th><th>Year</th><th>Program</th><th>Score</th><th>Actions</th></tr></thead><tbody id="pendingBody"></tbody></table></div>
+        </div>
+      </div>
+      <div class="tabpane hidden" id="tab-certs">
+        <div class="panel">
+          <div class="panel-head"><div><h3>Certificate Templates</h3><p>Choose one of 10 designs for each academic year. Completion certificates use that design; achievement awards use a standard navy-and-gold design with a gold, silver, or bronze seal by place.</p></div></div>
+          <div class="panel-body">
+            <div class="tpl-bar"><div class="tpl-year"><label for="tplYear">Academic year</label><select id="tplYear"></select></div><button type="button" class="btn ghost" id="tplPreview">👁️ Preview</button><button type="button" class="btn gold" id="tplApply">✔ Use for this year</button></div>
+            <div class="tpl-gallery" id="tplGallery"></div>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><div><h3>Academic Years &amp; Document Signatures</h3><p>Configure the completion certificate, statement of result and best performing student certificate in separate professional sections.</p></div><button class="btn" id="addYear" title="Add or edit academic year" aria-label="Add or edit academic year"><span class="button-icon">＋</span><span class="button-label">Add / Edit Year</span></button></div>
+          <div class="tablewrap"><table class="tbl"><thead><tr><th>Year</th><th>Course Period</th><th>Issue Date</th><th>Signatory 1</th><th>Signatory 2</th><th>Template</th><th>Actions</th></tr></thead><tbody id="yearBody"></tbody></table></div>
+        </div>
+      </div>
+      <div class="tabpane hidden" id="tab-awards">
+        <div class="panel">
+          <div class="panel-head"><div><h3>Best Performance Certificate</h3><p>Choose who receives an award. The highest final average takes 1st place (gold), the next 2nd (silver), then 3rd (bronze).</p></div><div class="award-toolbar"><label for="awardYear">Academic year</label><select id="awardYear"></select></div></div>
+          <div class="panel-body">
+            <div class="place-choices" id="placeChoices" role="radiogroup" aria-label="Places to award"></div>
+            <div id="awardTitles" class="award-titles"></div>
+            <label class="award-check"><input id="awardTies" type="checkbox"> Students with the same average share the place</label>
+            <p class="muted">When this is off, equal averages are ordered by Student ID, so only one student takes each place.</p>
+            <button type="button" class="btn" id="saveAwardSetup">Save Setting</button>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><div><h3>Winners</h3><p>Only students who passed all seven programs can win. Check the names, then issue the certificates.</p></div><button type="button" class="btn gold" id="issueAwards">🏆 Issue Certificates</button></div>
+          <p class="award-warning hidden" id="awardWarning"></p>
+          <div class="tablewrap"><table class="tbl"><thead><tr><th>Place</th><th>Student</th><th>Average</th><th>Certificate No.</th><th>Actions</th></tr></thead><tbody id="awardBody"></tbody></table></div>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><div><h3>Award Activity Log</h3><p>Setting changes and issued or withdrawn certificates are recorded here.</p></div><button type="button" class="btn ghost" id="refreshAwardActivity">↻ Refresh Log</button></div>
+          <div class="tablewrap"><table class="tbl"><thead><tr><th>Date</th><th>Master Admin</th><th>Action</th><th>Details</th></tr></thead><tbody id="awardActivityBody"></tbody></table></div>
+        </div>
+      </div>
+      <div class="tabpane hidden" id="tab-bin">
+        <div class="panel">
+          <div class="panel-head"><div><h3>Recycle Bin</h3><p>Deleted student records are kept for 30 days, then removed for good.</p></div><button type="button" class="btn red" id="emptyBin">Empty bin</button></div>
+          <div class="tablewrap"><table class="tbl"><thead><tr><th>Student</th><th>Year</th><th>Deleted</th><th>Deleted by</th><th>Days left</th><th>Actions</th></tr></thead><tbody id="binBody"></tbody></table></div>
+        </div>
+      </div>
+      <div class="tabpane hidden" id="tab-users">
+        <div class="panel">
+          <div class="panel-head"><div><h3>User Accounts</h3><p>Approve new staff, assign responsibilities or remove accounts.</p></div></div>
+          <div class="tablewrap"><table class="tbl"><thead><tr><th>User ID</th><th>Full Name</th><th>Username</th><th>Role</th><th>Status</th><th>Responsibilities</th><th>Registered</th><th>Actions</th></tr></thead><tbody id="userBody"></tbody></table></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <nav id="tabbar" aria-label="Main">
+    <button type="button" data-p="home" class="active"><i>🏠</i>Home</button>
+    <button type="button" data-p="results"><i>📝</i>Results</button>
+    <button type="button" data-p="reports" class="admin-only hidden"><i>📊</i>Reports</button>
+    <button type="button" data-p="admin" class="admin-only hidden"><i>🛡️</i>Control<em id="pendingDot" class="hidden"></em></button>
+    <button type="button" id="tabMenu"><i>☰</i>More</button>
+  </nav>
+</div>
+
+<!-- Modals -->
+<div id="modal" class="modal hidden"><div class="mbox" id="mbox" role="dialog" aria-modal="true"></div></div>
+<div id="certModal" class="modal hidden"><div class="certwrap">
+  <p class="verified-banner hidden" id="verBanner">✔ VERIFIED – this is a genuine record of Adventist Health System SL</p>
+  <div class="certview"><div id="certSizer"><div id="certScale"><div id="cert"></div></div></div></div>
+  <div class="certbar">
+    <div class="zoombar" role="group" aria-label="Zoom"><button type="button" id="cZoomOut" aria-label="Zoom out">−</button><span id="cZoomVal">Fit</span><button type="button" id="cZoomIn" aria-label="Zoom in">+</button><button type="button" id="cFit">Fit</button></div>
+    <button class="btn" id="cImg">🖼️ Print as Image</button><button class="btn" id="cPdf">📄 Save as PDF</button>
+    <button class="btn" id="cPrint">🖨️ Print</button><button class="btn gold hidden" id="cSwitch"></button><button class="btn ghost" id="cClose">Close</button>
+  </div>
+  <p class="certtip">Tip: use + / − to zoom and drag to move around. Turn your phone sideways for a larger view.</p></div></div>
+<div id="dlg" class="modal dlg hidden" role="alertdialog" aria-modal="true" aria-labelledby="dlgTitle" aria-describedby="dlgMsg"><div class="dlgbox" id="dlgBox"></div></div>
+<div id="loader" aria-hidden="true"></div>
+<noscript><p style="padding:20px;text-align:center">Please enable JavaScript to use this system.</p></noscript>
+<style id="pageStyle"></style>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+<script src="js/reports.js"></script>
+<script src="js/extras.js"></script>
+</body></html>
